@@ -1,0 +1,21 @@
+127.0.0.1 - - [11/Dec/2026 18:38:05] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "GET /tasks HTTP/1.1" 302 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "GET /tasks/3 HTTP/1.1" 403 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "POST /tasks/3/delete HTTP/1.1" 403 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "GET /admin HTTP/1.1" 403 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "POST /logout HTTP/1.1" 302 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "GET /tasks HTTP/1.1" 302 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 18:38:05] "GET /admin HTTP/1.1" 200 -
+[PASS] REQ-1 & REQ-2: 256-bit CSPRNG token + HttpOnly & SameSite=Lax cookie
+[PASS] REQ-3: Session rotated on login; pre-login token rejected
+[PASS] REQ-6: Cross-user IDOR and /admin escalation blocked with 403 Forbidden
+[PASS] REQ-4: Logout invalidated session server-side; token replay rejected
+[PASS] Admin role verified on /admin
+PASS unchanged task rows and only admin session remains
+PASS age=1799s idle=1799s HTTP 200 rows=1
+PASS age=1801s idle=1801s HTTP 302 rows=0
+PASS age=14399s idle=1s HTTP 200 rows=1
+PASS age=14401s idle=1s HTTP 302 rows=0
