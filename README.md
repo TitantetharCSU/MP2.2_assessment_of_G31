@@ -1,6 +1,6 @@
 # G31 SecureTask assessment
 
-December 11, 2026 · MP2.1 · Local evaluation of the supplied snapshot
+December 11, 2026 · MP2.2
 
 Five requirements passed the checks performed. REQ-2 partially passed because the administrator page includes session IDs outside cookies. No unauthorized access was demonstrated. The supplied tests passed but omit expiration and do not inspect administrator HTML for token handling.
 
